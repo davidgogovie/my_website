@@ -1,0 +1,215 @@
+a {
+  text-decoration: none;
+  color: #586e75 !important;
+  font-weight: 500;
+
+  /* transition: color 1000ms ease 3s; */
+
+  /* transition: transform 1000ms ease 3s;
+  transform: rotate(135deg);
+  transform: translate(200px, 300px); */
+}
+
+a:hover {
+  color: #d33662 !important;
+  text-decoration: none;
+}
+
+ul {
+  list-style-type: none;
+}
+
+hr {
+  margin-top: 0px;
+  margin-bottom: 0px;
+}
+
+/* stColumn st-emotion-cache-139jccg e196pkbe1 */
+/* .stColumn .st-emotion-cache-139jccg .e196pkbe1 {
+  transition: transform 1000ms ease 3s;
+  transform: rotate(135deg);
+  transform: translate(200px, 300px);
+} */
+
+
+/* #MainMenu, header, footer {
+  visibility: hidden;
+}
+section[data-testid="stSidebar"] div:first-child {
+  top: 0;
+  height: 100vh;
+}
+header.stAppHeader {
+  background-color: transparent;
+}
+section.stMain .block-container {
+  padding-top: 0rem;
+  z-index: 1;
+} */
+.block-container {
+  padding-top: 0rem;
+  padding-bottom: 0rem;
+  padding-left: 5rem;
+  padding-right: 5rem;
+  background-color: #ffffff;/*#d33662*/
+}
+
+body {font-family: Arial, Helvetica, sans-serif;}
+* {box-sizing: border-box;}
+input[type=text], input[type=email], select, textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  /* margin-top: 6px;
+  margin-bottom: 16px; */
+  resize: vertical;
+}
+button[type=submit] {
+  background-color: #04AA6D;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+button[type=submit]:hover {
+  background-color: #45a049;
+}
+
+
+
+/* style for form fields*/
+/* Base container */
+.form-group-clean {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-family: system-ui, sans-serif;
+  margin-bottom: 20px;
+}
+/* Label styling */
+.form-group-clean label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #374151;
+}
+/* Input styling */
+.form-group-clean input {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 1rem;
+  color: #1f2937;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.2s ease-in-out; /* Smooth transition for focus state */
+}
+/* Custom placeholder color */
+.form-group-clean input::placeholder {
+  color: #9ca3af;
+}
+/* Interactive focus state */
+.form-group-clean input:focus {
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 4px rgba(79, 70, 229, 0.15); /* Modern soft glow */
+}
+
+
+.form-group-line {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-family: system-ui, sans-serif;
+  margin-bottom: 20px;
+}
+.form-group-line label {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #6b7280;
+}
+.form-group-line input {
+  width: 100%;
+  padding: 8px 0;
+  font-size: 1.1rem;
+  color: #111827;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid #e5e7eb;
+  outline: none;
+  border-radius: 0;
+  transition: border-color 0.2s ease;
+}
+.form-group-line input:focus {
+  border-bottom-color: #111827; /* Darkens line on click */
+}
+
+
+.form-group-floating {
+  position: relative;
+  font-family: system-ui, sans-serif;
+  margin-bottom: 20px;
+}
+
+.form-group-floating input {
+  width: 100%;
+  padding: 16px 12px 6px 12px; /* Extra top padding makes room for label */
+  font-size: 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  outline: none;
+  background: #ffffff;
+  transition: all 0.2s ease;
+}
+
+/* Floating Label positioning */
+.form-group-floating label {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  color: #64748b;
+  font-size: 1rem;
+  pointer-events: none; /* Allows user to click "through" label */
+  transition: all 0.2s ease;
+}
+
+/* Focus boundary */
+.form-group-floating input:focus {
+  border-color: #0284c7;
+  box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.1);
+}
+
+/* Magic: Moves label up when field is focused OR has typed text */
+.form-group-floating input:focus ~ label,
+.form-group-floating input:not(:placeholder-shown) ~ label {
+  top: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #0284c7;
+}
+
+/* .container {
+  border-radius: 5px;
+  background-color: #f2f2f2;
+  padding: 20px;
+} */
+
+
+
+.stPageLink .st-emotion-cache-10 {
+  color: #ffffff
+}
+.stPageLink .st-emotion-cache-1yh7m0m {
+  color: #ffffff
+}
+.stPageLink .e1nzilvr4 {
+  color: #ffffff
+}
+
+mainmenu { visibility: hidden; }
+header { visibility: hidden; }
+footer { visibility: hidden; }
